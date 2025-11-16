@@ -1,0 +1,15 @@
+{
+  "name": "anon/report-engine-portfolio",
+  "description": "Sanitized, portfolio-ready version of a PHP Report Engine",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.0",
+    "vlucas/phpdotenv": "^5.6"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
